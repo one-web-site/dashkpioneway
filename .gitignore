@@ -1,0 +1,9 @@
+# segredos / dados — nunca commitar
+keys/*.json
+!keys/*.example
+database.sqlite
+database.sqlite.*
+*.bak
+*.bak_*
+.DS_Store
+cache_1.json

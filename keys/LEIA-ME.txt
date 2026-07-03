@@ -1,0 +1,5 @@
+Coloque aqui suas proprias chaves do Google Ad Manager:
+  gam-oauth.json           (OAuth: client_id, client_secret, refresh_token)
+  gam-<NETWORKCODE>.json    (uma por rede GAM)
+  gam-service-account.json  (opcional, service account)
+Nenhuma chave real acompanha este pacote.
